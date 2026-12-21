@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="125dp"
+            android:layout_height="125dp"
+            android:src="@drawable/ic_fridge"
+            android:contentDescription="@string/activity_main_description_1"
+            android:layout_marginTop="35dp"/>
+
+        <!-- App Name -->
+        <TextView
+            android:id="@+id/txtAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_main_text_2"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_green"
+            android:layout_marginTop="18dp"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/txtTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_main_text_3"
+            android:textSize="15sp"
+            android:textColor="@color/app_text_secondary"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Welcome Heading -->
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_main_text_4"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="@color/app_text_primary"
+            android:gravity="center"
+            android:layout_marginTop="45dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/txtDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_main_text_5"
+            android:textSize="16sp"
+            android:textColor="@color/app_text_secondary"
+            android:gravity="center"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Features -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/settings_card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/activity_main_text_6"
+                android:textColor="@color/brand_green"
+                android:textSize="15sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/activity_main_text_7"
+                android:textColor="@color/brand_green"
+                android:textSize="15sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/activity_main_text_8"
+                android:textColor="@color/brand_green"
+                android:textSize="15sp"/>
+
+        </LinearLayout>
+
+        <!-- Get Started Button -->
+        <Button
+            android:id="@+id/btnGetStarted"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/activity_main_text_9"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/brand_green"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

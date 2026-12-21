@@ -1,0 +1,20 @@
+{
+  "Apple_Fresh": {"food_class":"Apple","condition_label":"fresh"},
+  "Apple_Rotten": {"food_class":"Apple","condition_label":"rotten"},
+  "Banana_Fresh": {"food_class":"Banana","condition_label":"fresh"},
+  "Banana_Rotten": {"food_class":"Banana","condition_label":"rotten"},
+  "Carrot_Fresh": {"food_class":"Carrot","condition_label":"fresh"},
+  "Carrot_Rotten": {"food_class":"Carrot","condition_label":"rotten"},
+  "Cucumber_Fresh": {"food_class":"Cucumber","condition_label":"fresh"},
+  "Cucumber_Rotten": {"food_class":"Cucumber","condition_label":"rotten"},
+  "Grape_Fresh": {"food_class":"Grape","condition_label":"fresh"},
+  "Grape_Rotten": {"food_class":"Grape","condition_label":"rotten"},
+  "Grapes_Fresh": {"food_class":"Grape","condition_label":"fresh"},
+  "Grapes_Rotten": {"food_class":"Grape","condition_label":"rotten"},
+  "Orange_Fresh": {"food_class":"Orange","condition_label":"fresh"},
+  "Orange_Rotten": {"food_class":"Orange","condition_label":"rotten"},
+  "Potato_Fresh": {"food_class":"Potato","condition_label":"fresh"},
+  "Potato_Rotten": {"food_class":"Potato","condition_label":"rotten"},
+  "Tomato_Fresh": {"food_class":"Tomato","condition_label":"fresh"},
+  "Tomato_Rotten": {"food_class":"Tomato","condition_label":"rotten"}
+}

@@ -1,0 +1,505 @@
+{
+  "classes": [
+    "Apple",
+    "Banana",
+    "Carrot",
+    "Cucumber",
+    "Grape",
+    "Onion",
+    "Orange",
+    "Potato",
+    "Tomato"
+  ],
+  "confusion_matrix": [
+    [
+      5404,
+      0,
+      0,
+      2,
+      16,
+      12,
+      7,
+      36,
+      29
+    ],
+    [
+      1,
+      718,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      50,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      25,
+      0,
+      0,
+      2250,
+      2,
+      1,
+      0,
+      19,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1536,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1043,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1022,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      601,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3410
+    ]
+  ],
+  "per_class": {
+    "Apple": {
+      "accuracy": 0.9814747548129313,
+      "support": 5506
+    },
+    "Banana": {
+      "accuracy": 0.9986091794158554,
+      "support": 719
+    },
+    "Carrot": {
+      "accuracy": 1.0,
+      "support": 50
+    },
+    "Cucumber": {
+      "accuracy": 0.979538528515455,
+      "support": 2297
+    },
+    "Grape": {
+      "accuracy": 0.9986996098829649,
+      "support": 1538
+    },
+    "Onion": {
+      "accuracy": 0.9980861244019139,
+      "support": 1045
+    },
+    "Orange": {
+      "accuracy": 1.0,
+      "support": 1022
+    },
+    "Potato": {
+      "accuracy": 1.0,
+      "support": 601
+    },
+    "Tomato": {
+      "accuracy": 0.9991210079109288,
+      "support": 3413
+    }
+  },
+  "test_accuracy": 0.9903032548946946,
+  "macro_test_accuracy": 0.9950588005488944,
+  "test_samples": 16191,
+  "natural_photo_test": {
+    "classes": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Cucumber",
+      "Grape",
+      "Onion",
+      "Orange",
+      "Potato",
+      "Tomato"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        17,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        17
+      ]
+    ],
+    "per_class": {
+      "Apple": {
+        "accuracy": 0.7142857142857143,
+        "support": 14
+      },
+      "Banana": {
+        "accuracy": 1.0,
+        "support": 15
+      },
+      "Carrot": {
+        "accuracy": 0.9375,
+        "support": 16
+      },
+      "Cucumber": {
+        "accuracy": 1.0,
+        "support": 17
+      },
+      "Grape": {
+        "accuracy": 0.8947368421052632,
+        "support": 19
+      },
+      "Onion": {
+        "accuracy": 0.9375,
+        "support": 16
+      },
+      "Orange": {
+        "accuracy": 0.9230769230769231,
+        "support": 13
+      },
+      "Potato": {
+        "accuracy": 0.8666666666666667,
+        "support": 15
+      },
+      "Tomato": {
+        "accuracy": 0.9444444444444444,
+        "support": 18
+      }
+    },
+    "test_accuracy": 0.916083916083916,
+    "macro_test_accuracy": 0.9131345100643347,
+    "test_samples": 143
+  },
+  "natural_photo_test_images_by_class": {
+    "Apple": 14,
+    "Banana": 15,
+    "Carrot": 16,
+    "Cucumber": 17,
+    "Grape": 19,
+    "Onion": 16,
+    "Orange": 13,
+    "Potato": 15,
+    "Tomato": 18
+  },
+  "natural_photo_training_images_by_class": {
+    "Apple": 57,
+    "Banana": 58,
+    "Carrot": 62,
+    "Cucumber": 69,
+    "Grape": 76,
+    "Onion": 64,
+    "Orange": 52,
+    "Potato": 59,
+    "Tomato": 72
+  },
+  "natural_photo_exact_duplicate_audit": {
+    "counts": {
+      "train": {
+        "Apple": 57,
+        "Banana": 58,
+        "Carrot": 62,
+        "Cucumber": 69,
+        "Grape": 76,
+        "Onion": 64,
+        "Orange": 52,
+        "Potato": 59,
+        "Tomato": 72
+      },
+      "test": {
+        "Apple": 14,
+        "Banana": 15,
+        "Carrot": 16,
+        "Cucumber": 17,
+        "Grape": 19,
+        "Onion": 16,
+        "Orange": 13,
+        "Potato": 15,
+        "Tomato": 18
+      }
+    },
+    "exact_duplicate_audit": {
+      "Training_files": 569,
+      "Test_files": 143,
+      "duplicates_within_training": 0,
+      "duplicates_within_test": 0,
+      "duplicates_across_splits": 0
+    },
+    "natural_test_vs_fruits360": {
+      "overlaps_fruits360_training": 0,
+      "overlaps_fruits360_test": 0
+    }
+  },
+  "training_images_by_class": {
+    "Apple": 2557,
+    "Banana": 2199,
+    "Carrot": 213,
+    "Cucumber": 2569,
+    "Grape": 2576,
+    "Onion": 2564,
+    "Orange": 2552,
+    "Potato": 1862,
+    "Tomato": 2572
+  },
+  "test_images_by_class": {
+    "Apple": 5506,
+    "Banana": 719,
+    "Carrot": 50,
+    "Cucumber": 2297,
+    "Grape": 1538,
+    "Onion": 1045,
+    "Orange": 1022,
+    "Potato": 601,
+    "Tomato": 3413
+  },
+  "exact_duplicate_audit": {
+    "Training_files": 48663,
+    "Test_files": 16191,
+    "duplicates_within_training": 0,
+    "duplicates_within_test": 0,
+    "duplicates_across_splits": 0
+  },
+  "architecture": "EfficientNetB0",
+  "input_size": 160,
+  "training_configuration": {
+    "seed": 42,
+    "batch_size": 32,
+    "epochs_completed": 7,
+    "train_limit_per_class": 2500,
+    "class_weighting": "inverse class frequency",
+    "validation_fraction_from_training": 0.15,
+    "quantization": "dynamic-range int8 weights; float32 input and activations"
+  },
+  "exported_tflite_rotation_test": {
+    "samples": 16191,
+    "accuracy_by_clockwise_quarter_turn": {
+      "0_degrees": 0.9877709838799333,
+      "90_degrees": 0.9835711197578901,
+      "180_degrees": 0.9872151195108394,
+      "270_degrees": 0.9862269161880057
+    },
+    "four_rotation_probability_average_accuracy": 0.9907355938484343,
+    "same_top1_for_all_four_rotations": 0.9702921376073127,
+    "confidence_threshold": 0.6,
+    "accepted_coverage": 0.9827682045580878,
+    "accepted_accuracy": 0.9964177978883861,
+    "per_class_four_rotation_accuracy": {
+      "Apple": 0.9901925172539048,
+      "Banana": 1.0,
+      "Carrot": 1.0,
+      "Cucumber": 0.9608184588593818,
+      "Grape": 1.0,
+      "Onion": 1.0,
+      "Orange": 1.0,
+      "Potato": 0.9966722129783694,
+      "Tomato": 0.998828010547905
+    },
+    "per_class_accepted_coverage": {
+      "Apple": 0.9743915728296404,
+      "Banana": 1.0,
+      "Carrot": 1.0,
+      "Cucumber": 0.9638659120592077,
+      "Grape": 1.0,
+      "Onion": 0.9961722488038277,
+      "Orange": 1.0,
+      "Potato": 0.9916805324459235,
+      "Tomato": 0.9865221213009083
+    },
+    "per_class_accepted_accuracy": {
+      "Apple": 0.9962721342031687,
+      "Banana": 1.0,
+      "Carrot": 1.0,
+      "Cucumber": 0.9832881662149955,
+      "Grape": 1.0,
+      "Onion": 1.0,
+      "Orange": 1.0,
+      "Potato": 1.0,
+      "Tomato": 1.0
+    }
+  },
+  "exported_tflite_natural_photo_test": {
+    "samples": 143,
+    "accuracy_by_clockwise_quarter_turn": {
+      "0_degrees": 0.9090909090909091,
+      "90_degrees": 0.916083916083916,
+      "180_degrees": 0.916083916083916,
+      "270_degrees": 0.8811188811188811
+    },
+    "four_rotation_probability_average_accuracy": 0.9300699300699301,
+    "same_top1_for_all_four_rotations": 0.8461538461538461,
+    "confidence_threshold": 0.6,
+    "accepted_coverage": 0.8881118881118881,
+    "accepted_accuracy": 0.9606299212598425,
+    "per_class_four_rotation_accuracy": {
+      "Apple": 0.7142857142857143,
+      "Banana": 1.0,
+      "Carrot": 0.9375,
+      "Cucumber": 1.0,
+      "Grape": 0.9473684210526315,
+      "Onion": 0.9375,
+      "Orange": 0.9230769230769231,
+      "Potato": 0.9333333333333333,
+      "Tomato": 0.9444444444444444
+    },
+    "per_class_accepted_coverage": {
+      "Apple": 0.7142857142857143,
+      "Banana": 0.9333333333333333,
+      "Carrot": 0.9375,
+      "Cucumber": 1.0,
+      "Grape": 0.8421052631578947,
+      "Onion": 0.8125,
+      "Orange": 0.7692307692307693,
+      "Potato": 0.9333333333333333,
+      "Tomato": 1.0
+    },
+    "per_class_accepted_accuracy": {
+      "Apple": 0.8,
+      "Banana": 1.0,
+      "Carrot": 1.0,
+      "Cucumber": 1.0,
+      "Grape": 0.9375,
+      "Onion": 0.9230769230769231,
+      "Orange": 1.0,
+      "Potato": 1.0,
+      "Tomato": 0.9444444444444444
+    }
+  },
+  "model_size_bytes": 4564560,
+  "minimum_confidence": 0.6
+}

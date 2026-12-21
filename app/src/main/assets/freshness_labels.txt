@@ -1,0 +1,16 @@
+Apple_fresh
+Apple_rotten
+Banana_fresh
+Banana_rotten
+Carrot_fresh
+Carrot_rotten
+Cucumber_fresh
+Cucumber_rotten
+Grape_fresh
+Grape_rotten
+Orange_fresh
+Orange_rotten
+Potato_fresh
+Potato_rotten
+Tomato_fresh
+Tomato_rotten

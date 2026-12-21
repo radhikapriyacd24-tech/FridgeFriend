@@ -1,0 +1,2 @@
+tensorflow-cpu==2.19.1
+kagglehub==0.3.12

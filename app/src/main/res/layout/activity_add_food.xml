@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/add_food_title"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="@color/brand_green"/>
+
+    <EditText
+        android:id="@+id/etFoodName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/food_name"
+        android:inputType="textCapSentences"
+        android:importantForAutofill="no"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/etQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/food_quantity_hint"
+        android:inputType="text"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/etCategory"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/food_category_hint"
+        android:inputType="textCapWords"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/etExpiry"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/expiry_date_hint"
+        android:inputType="text"
+        android:importantForAutofill="no" />
+
+    <Button
+        android:id="@+id/btnSaveFood"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/save_food"
+        android:backgroundTint="@color/brand_green"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnScanFood"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/scan_food"
+        android:textColor="@color/button_text"
+        android:backgroundTint="@color/brand_green"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

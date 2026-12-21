@@ -1,0 +1,19 @@
+Decode audit: 30,580 accepted, 1 quarantined.
+Exact dedup: 30,576 retained, 0 duplicates removed, 4 conflicting records quarantined. Computing canonical aHashes…
+Perceptual hashes complete; clustering near-duplicates…
+Epoch 1/8
+215/215 - 10s - 48ms/step - accuracy: 0.6822 - loss: 1.1659 - val_accuracy: 0.8316 - val_loss: 0.5895 - learning_rate: 0.0010
+Epoch 2/8
+215/215 - 6s - 28ms/step - accuracy: 0.8670 - loss: 0.4961 - val_accuracy: 0.8733 - val_loss: 0.4425 - learning_rate: 0.0010
+Epoch 3/8
+215/215 - 6s - 28ms/step - accuracy: 0.8957 - loss: 0.3758 - val_accuracy: 0.8953 - val_loss: 0.3681 - learning_rate: 0.0010
+Epoch 4/8
+215/215 - 6s - 29ms/step - accuracy: 0.9108 - loss: 0.3153 - val_accuracy: 0.9090 - val_loss: 0.3266 - learning_rate: 0.0010
+Epoch 5/8
+215/215 - 7s - 33ms/step - accuracy: 0.9168 - loss: 0.2805 - val_accuracy: 0.9073 - val_loss: 0.3196 - learning_rate: 0.0010
+Epoch 6/8
+215/215 - 7s - 35ms/step - accuracy: 0.9289 - loss: 0.2470 - val_accuracy: 0.9170 - val_loss: 0.2811 - learning_rate: 0.0010
+Epoch 7/8
+215/215 - 8s - 38ms/step - accuracy: 0.9321 - loss: 0.2259 - val_accuracy: 0.9220 - val_loss: 0.2771 - learning_rate: 0.0010
+Epoch 8/8
+215/215 - 8s - 35ms/step - accuracy: 0.9350 - loss: 0.2166 - val_accuracy: 0.9213 - val_loss: 0.2632 - learning_rate: 0.0010

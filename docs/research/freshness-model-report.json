@@ -1,0 +1,1448 @@
+{
+  "architecture": "MobileNetV3Small",
+  "input_size": 192,
+  "seed": 42,
+  "epochs_completed": 8,
+  "checkpoint_resumed": true,
+  "training_source_ids": [
+    "kaggle:siavash93/freshness44"
+  ],
+  "validation_source_ids": [
+    "kaggle:siavash93/freshness44"
+  ],
+  "test_source_ids": [
+    "kaggle:siavash93/freshness44"
+  ],
+  "split_audit": {
+    "split_method": "prepared exploratory image-level splits",
+    "pairwise_checks": [
+      {
+        "train_images": 13718,
+        "test_images": 2999,
+        "duplicate_hashes_across_splits": 0,
+        "known_physical_items_across_splits": 0,
+        "physical_item_ids_missing": 16717
+      },
+      {
+        "train_images": 13718,
+        "test_images": 4370,
+        "duplicate_hashes_across_splits": 0,
+        "known_physical_items_across_splits": 0,
+        "physical_item_ids_missing": 18088
+      },
+      {
+        "train_images": 2999,
+        "test_images": 4370,
+        "duplicate_hashes_across_splits": 0,
+        "known_physical_items_across_splits": 0,
+        "physical_item_ids_missing": 7369
+      }
+    ],
+    "warning": "Specimen independence is unverified. Near-duplicate grouping must be performed when preparing these splits."
+  },
+  "train_counts": {
+    "Apple_fresh": 1673,
+    "Apple_rotten": 1809,
+    "Banana_fresh": 1604,
+    "Banana_rotten": 1662,
+    "Carrot_fresh": 384,
+    "Carrot_rotten": 294,
+    "Cucumber_fresh": 310,
+    "Cucumber_rotten": 223,
+    "Grape_fresh": 124,
+    "Grape_rotten": 206,
+    "Orange_fresh": 1545,
+    "Orange_rotten": 1550,
+    "Potato_fresh": 280,
+    "Potato_rotten": 339,
+    "Tomato_fresh": 729,
+    "Tomato_rotten": 986
+  },
+  "validation_counts": {
+    "Apple_fresh": 384,
+    "Apple_rotten": 433,
+    "Banana_fresh": 354,
+    "Banana_rotten": 370,
+    "Carrot_fresh": 81,
+    "Carrot_rotten": 69,
+    "Cucumber_fresh": 60,
+    "Cucumber_rotten": 42,
+    "Grape_fresh": 28,
+    "Grape_rotten": 42,
+    "Orange_fresh": 374,
+    "Orange_rotten": 328,
+    "Potato_fresh": 63,
+    "Potato_rotten": 95,
+    "Tomato_fresh": 124,
+    "Tomato_rotten": 152
+  },
+  "test_counts": {
+    "Apple_fresh": 520,
+    "Apple_rotten": 516,
+    "Banana_fresh": 522,
+    "Banana_rotten": 483,
+    "Carrot_fresh": 115,
+    "Carrot_rotten": 88,
+    "Cucumber_fresh": 114,
+    "Cucumber_rotten": 70,
+    "Grape_fresh": 262,
+    "Grape_rotten": 233,
+    "Orange_fresh": 506,
+    "Orange_rotten": 436,
+    "Potato_fresh": 84,
+    "Potato_rotten": 101,
+    "Tomato_fresh": 118,
+    "Tomato_rotten": 202
+  },
+  "validation": {
+    "joint_accuracy": 0.9213071023674558,
+    "food_and_condition_confusion_matrix": [
+      [
+        358,
+        6,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        12,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        29,
+        371,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        7,
+        5,
+        7,
+        2,
+        9
+      ],
+      [
+        2,
+        0,
+        347,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        360,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        79,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        58,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        5,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        39,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        338,
+        28,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        5,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        24,
+        285,
+        5,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        56,
+        5,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        5,
+        81,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        123,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        146
+      ]
+    ],
+    "condition_given_known_food_confusion_matrix": [
+      [
+        [
+          377,
+          7
+        ],
+        [
+          35,
+          398
+        ]
+      ],
+      [
+        [
+          351,
+          3
+        ],
+        [
+          2,
+          368
+        ]
+      ],
+      [
+        [
+          79,
+          2
+        ],
+        [
+          7,
+          62
+        ]
+      ],
+      [
+        [
+          60,
+          0
+        ],
+        [
+          6,
+          36
+        ]
+      ],
+      [
+        [
+          28,
+          0
+        ],
+        [
+          0,
+          42
+        ]
+      ],
+      [
+        [
+          345,
+          29
+        ],
+        [
+          26,
+          302
+        ]
+      ],
+      [
+        [
+          58,
+          5
+        ],
+        [
+          6,
+          89
+        ]
+      ],
+      [
+        [
+          123,
+          1
+        ],
+        [
+          3,
+          149
+        ]
+      ]
+    ],
+    "food_classes": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Cucumber",
+      "Grape",
+      "Orange",
+      "Potato",
+      "Tomato"
+    ],
+    "condition_labels": [
+      "fresh",
+      "rotten"
+    ],
+    "per_food": {
+      "Apple": {
+        "support": 817,
+        "joint_accuracy": 0.8922888616891065,
+        "fresh_recall_given_food": 0.9817708333333334,
+        "rotten_recall_given_food": 0.9191685912240185
+      },
+      "Banana": {
+        "support": 724,
+        "joint_accuracy": 0.9765193370165746,
+        "fresh_recall_given_food": 0.9915254237288136,
+        "rotten_recall_given_food": 0.9945945945945946
+      },
+      "Carrot": {
+        "support": 150,
+        "joint_accuracy": 0.9133333333333333,
+        "fresh_recall_given_food": 0.9753086419753086,
+        "rotten_recall_given_food": 0.8985507246376812
+      },
+      "Cucumber": {
+        "support": 102,
+        "joint_accuracy": 0.9215686274509803,
+        "fresh_recall_given_food": 1.0,
+        "rotten_recall_given_food": 0.8571428571428571
+      },
+      "Grape": {
+        "support": 70,
+        "joint_accuracy": 0.9571428571428572,
+        "fresh_recall_given_food": 1.0,
+        "rotten_recall_given_food": 1.0
+      },
+      "Orange": {
+        "support": 702,
+        "joint_accuracy": 0.8874643874643875,
+        "fresh_recall_given_food": 0.9224598930481284,
+        "rotten_recall_given_food": 0.9207317073170732
+      },
+      "Potato": {
+        "support": 158,
+        "joint_accuracy": 0.8670886075949367,
+        "fresh_recall_given_food": 0.9206349206349206,
+        "rotten_recall_given_food": 0.9368421052631579
+      },
+      "Tomato": {
+        "support": 276,
+        "joint_accuracy": 0.9746376811594203,
+        "fresh_recall_given_food": 0.9919354838709677,
+        "rotten_recall_given_food": 0.9802631578947368
+      }
+    },
+    "sample_count": 2999
+  },
+  "test": {
+    "joint_accuracy": 0.9329519450800915,
+    "food_and_condition_confusion_matrix": [
+      [
+        473,
+        15,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        16,
+        4,
+        2,
+        0,
+        3,
+        4
+      ],
+      [
+        39,
+        437,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        11,
+        5,
+        9,
+        0,
+        11
+      ],
+      [
+        0,
+        0,
+        517,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        473,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        108,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        74,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        109,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        5,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        262,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        231,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        492,
+        9,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        6,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        24,
+        384,
+        7,
+        5,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        78,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        13,
+        79,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        113,
+        1
+      ],
+      [
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        6,
+        187
+      ]
+    ],
+    "condition_given_known_food_confusion_matrix": [
+      [
+        [
+          504,
+          16
+        ],
+        [
+          42,
+          474
+        ]
+      ],
+      [
+        [
+          518,
+          4
+        ],
+        [
+          4,
+          479
+        ]
+      ],
+      [
+        [
+          110,
+          5
+        ],
+        [
+          10,
+          78
+        ]
+      ],
+      [
+        [
+          111,
+          3
+        ],
+        [
+          5,
+          65
+        ]
+      ],
+      [
+        [
+          262,
+          0
+        ],
+        [
+          2,
+          231
+        ]
+      ],
+      [
+        [
+          497,
+          9
+        ],
+        [
+          26,
+          410
+        ]
+      ],
+      [
+        [
+          82,
+          2
+        ],
+        [
+          13,
+          88
+        ]
+      ],
+      [
+        [
+          117,
+          1
+        ],
+        [
+          9,
+          193
+        ]
+      ]
+    ],
+    "food_classes": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Cucumber",
+      "Grape",
+      "Orange",
+      "Potato",
+      "Tomato"
+    ],
+    "condition_labels": [
+      "fresh",
+      "rotten"
+    ],
+    "per_food": {
+      "Apple": {
+        "support": 1036,
+        "joint_accuracy": 0.8783783783783784,
+        "fresh_recall_given_food": 0.9692307692307692,
+        "rotten_recall_given_food": 0.9186046511627907
+      },
+      "Banana": {
+        "support": 1005,
+        "joint_accuracy": 0.9850746268656716,
+        "fresh_recall_given_food": 0.9923371647509579,
+        "rotten_recall_given_food": 0.9917184265010351
+      },
+      "Carrot": {
+        "support": 203,
+        "joint_accuracy": 0.896551724137931,
+        "fresh_recall_given_food": 0.9565217391304348,
+        "rotten_recall_given_food": 0.8863636363636364
+      },
+      "Cucumber": {
+        "support": 184,
+        "joint_accuracy": 0.9184782608695652,
+        "fresh_recall_given_food": 0.9736842105263158,
+        "rotten_recall_given_food": 0.9285714285714286
+      },
+      "Grape": {
+        "support": 495,
+        "joint_accuracy": 0.9959595959595959,
+        "fresh_recall_given_food": 1.0,
+        "rotten_recall_given_food": 0.9914163090128756
+      },
+      "Orange": {
+        "support": 942,
+        "joint_accuracy": 0.9299363057324841,
+        "fresh_recall_given_food": 0.9822134387351779,
+        "rotten_recall_given_food": 0.9403669724770642
+      },
+      "Potato": {
+        "support": 185,
+        "joint_accuracy": 0.8486486486486486,
+        "fresh_recall_given_food": 0.9761904761904762,
+        "rotten_recall_given_food": 0.8712871287128713
+      },
+      "Tomato": {
+        "support": 320,
+        "joint_accuracy": 0.9375,
+        "fresh_recall_given_food": 0.9915254237288136,
+        "rotten_recall_given_food": 0.9554455445544554
+      }
+    },
+    "sample_count": 4370
+  },
+  "majority_condition_baseline": {
+    "description": "Uses the true food class, then predicts the training-set majority freshness state for that food.",
+    "accuracy_given_true_food": 0.5034324942791762,
+    "predicted_condition_by_food": {
+      "Apple": "rotten",
+      "Banana": "rotten",
+      "Carrot": "fresh",
+      "Cucumber": "fresh",
+      "Grape": "rotten",
+      "Orange": "rotten",
+      "Potato": "rotten",
+      "Tomato": "rotten"
+    },
+    "test_support_by_food": {
+      "Apple": 1036,
+      "Banana": 1005,
+      "Carrot": 203,
+      "Cucumber": 184,
+      "Grape": 495,
+      "Orange": 942,
+      "Potato": 185,
+      "Tomato": 320
+    }
+  },
+  "physical_item_ids_missing": 21087,
+  "notice": "Public-data experiment with the split described in split_audit. Household-phone generalization is unverified.",
+  "quantization": "float16",
+  "exported_tflite_test": {
+    "joint_accuracy": 0.9324942791762014,
+    "food_and_condition_confusion_matrix": [
+      [
+        473,
+        15,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        16,
+        4,
+        2,
+        0,
+        3,
+        4
+      ],
+      [
+        39,
+        438,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        11,
+        4,
+        9,
+        0,
+        11
+      ],
+      [
+        0,
+        0,
+        516,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        472,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        109,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        74,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        109,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        5,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        262,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        231,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        492,
+        9,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        24,
+        383,
+        7,
+        5,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        78,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        13,
+        79,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        113,
+        1
+      ],
+      [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        6,
+        186
+      ]
+    ],
+    "condition_given_known_food_confusion_matrix": [
+      [
+        [
+          504,
+          16
+        ],
+        [
+          42,
+          474
+        ]
+      ],
+      [
+        [
+          518,
+          4
+        ],
+        [
+          4,
+          479
+        ]
+      ],
+      [
+        [
+          110,
+          5
+        ],
+        [
+          10,
+          78
+        ]
+      ],
+      [
+        [
+          111,
+          3
+        ],
+        [
+          5,
+          65
+        ]
+      ],
+      [
+        [
+          262,
+          0
+        ],
+        [
+          2,
+          231
+        ]
+      ],
+      [
+        [
+          497,
+          9
+        ],
+        [
+          26,
+          410
+        ]
+      ],
+      [
+        [
+          82,
+          2
+        ],
+        [
+          13,
+          88
+        ]
+      ],
+      [
+        [
+          117,
+          1
+        ],
+        [
+          9,
+          193
+        ]
+      ]
+    ],
+    "food_classes": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Cucumber",
+      "Grape",
+      "Orange",
+      "Potato",
+      "Tomato"
+    ],
+    "condition_labels": [
+      "fresh",
+      "rotten"
+    ],
+    "per_food": {
+      "Apple": {
+        "support": 1036,
+        "joint_accuracy": 0.8793436293436293,
+        "fresh_recall_given_food": 0.9692307692307692,
+        "rotten_recall_given_food": 0.9186046511627907
+      },
+      "Banana": {
+        "support": 1005,
+        "joint_accuracy": 0.9830845771144279,
+        "fresh_recall_given_food": 0.9923371647509579,
+        "rotten_recall_given_food": 0.9917184265010351
+      },
+      "Carrot": {
+        "support": 203,
+        "joint_accuracy": 0.9014778325123153,
+        "fresh_recall_given_food": 0.9565217391304348,
+        "rotten_recall_given_food": 0.8863636363636364
+      },
+      "Cucumber": {
+        "support": 184,
+        "joint_accuracy": 0.9184782608695652,
+        "fresh_recall_given_food": 0.9736842105263158,
+        "rotten_recall_given_food": 0.9285714285714286
+      },
+      "Grape": {
+        "support": 495,
+        "joint_accuracy": 0.9959595959595959,
+        "fresh_recall_given_food": 1.0,
+        "rotten_recall_given_food": 0.9914163090128756
+      },
+      "Orange": {
+        "support": 942,
+        "joint_accuracy": 0.9288747346072187,
+        "fresh_recall_given_food": 0.9822134387351779,
+        "rotten_recall_given_food": 0.9403669724770642
+      },
+      "Potato": {
+        "support": 185,
+        "joint_accuracy": 0.8486486486486486,
+        "fresh_recall_given_food": 0.9761904761904762,
+        "rotten_recall_given_food": 0.8712871287128713
+      },
+      "Tomato": {
+        "support": 320,
+        "joint_accuracy": 0.934375,
+        "fresh_recall_given_food": 0.9915254237288136,
+        "rotten_recall_given_food": 0.9554455445544554
+      }
+    },
+    "sample_count": 4370
+  },
+  "tflite_size_bytes": 1928172,
+  "training_run_note": "Eight epochs on NVIDIA RTX 4060 Laptop GPU; evaluation and float16 export resumed from the saved checkpoint.",
+  "checkpoint_sha256": "5b768782941555c3ade9b3667dfd98cdb65f24349c644056892e9dba00c0bf8d",
+  "tflite_sha256": "3f7bc35ae345076482a6b81e21a54d822214bfb3fe187f9d0040acebe999af08"
+}

@@ -1,0 +1,16 @@
+<resources>
+    <color name="screen_background">#121A15</color>
+    <color name="app_text_primary">#E5EEE7</color>
+    <color name="app_text_secondary">#B5C2B8</color>
+    <color name="brand_green">#80C99D</color>
+    <color name="button_text">#102016</color>
+    <color name="settings_card_background">#202B23</color>
+    <color name="card_green_background">#20372A</color>
+    <color name="card_warning_background">#3A321E</color>
+    <color name="card_danger_background">#3A2323</color>
+    <color name="card_surface">#1D2720</color>
+    <color name="status_success">#80C99D</color>
+    <color name="status_warning">#F0C36A</color>
+    <color name="status_danger">#F08C8C</color>
+    <color name="status_neutral">#B5C2B8</color>
+</resources>

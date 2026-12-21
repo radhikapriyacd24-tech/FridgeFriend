@@ -1,0 +1,4 @@
+scipy==1.18.1
+Pillow
+numpy
+tensorflow==2.19.1

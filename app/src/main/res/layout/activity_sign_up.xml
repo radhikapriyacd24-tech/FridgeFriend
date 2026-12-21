@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_sign_up_text_1"
+            android:textSize="60sp"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_sign_up_text_2"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_green"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_sign_up_hint_3"
+            android:inputType="textPersonName"
+            android:autofillHints="personName"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/etSignEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_sign_up_hint_4"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress" />
+
+        <EditText
+            android:id="@+id/etSignPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_sign_up_hint_5"
+            android:inputType="textPassword"
+            android:autofillHints="newPassword" />
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_sign_up_hint_6"
+            android:inputType="textPassword"
+            android:autofillHints="newPassword" />
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/activity_sign_up_text_7"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/brand_green"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+</ScrollView>

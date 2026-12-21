@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_login_text_1"
+            android:textSize="65sp"
+            android:layout_marginTop="45dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_login_text_2"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_green"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_login_text_3"
+            android:textColor="@color/app_text_secondary"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_login_text_4"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_green"
+            android:layout_marginTop="45dp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_login_hint_5"
+            android:inputType="textEmailAddress"
+            android:autofillHints="username"
+            android:padding="12dp"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/activity_login_hint_6"
+            android:inputType="textPassword"
+            android:autofillHints="password"
+            android:padding="12dp"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/activity_login_text_7"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/brand_green"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:id="@+id/tvSignUp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_login_text_8"
+            android:textColor="@color/brand_green"
+            android:textSize="16sp"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+</ScrollView>

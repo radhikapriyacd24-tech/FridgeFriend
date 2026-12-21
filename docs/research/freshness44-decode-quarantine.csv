@@ -1,0 +1,2 @@
+image_path,sha256,reason
+Carrot_Fresh/freshCarrot (415).jpg,c792c80733dd179c8733537bdd73f72d4459462b71d5c753c34cb7998e511f05,TensorFlow decode_image rejected the file bytes or image encoding.

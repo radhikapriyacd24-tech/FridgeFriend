@@ -1,0 +1,77 @@
+# Image-Based Freshness Methods Survey
+
+**Updated:** 21 December 2026  
+**Application classes:** Apple, Banana, Carrot, Cucumber, Grape, Onion, Orange, Potato, Tomato.
+
+## Scope and interpretation
+
+This survey reviews primary studies and dataset descriptions for image-based produce ripeness, visible deterioration, freshness/quality classification, and remaining shelf life. It focuses on what the labels actually mean and whether the reported experiments support a phone-camera consumer feature.
+
+The terms **ripeness**, **freshness**, **quality**, **decay**, and **days remaining** are not interchangeable. An “overripe” banana may still be usable; a green tomato can be unripe without being spoiled; a visually normal citrus can have early internal fungal decay. Model outputs must be scoped to the target label.
+
+## Findings by class
+
+| App class | Image cues and established targets | Evidence and dataset/method | What the evidence does not establish |
+|---|---|---|---|
+| **Apple** | Surface color can indicate cultivar-specific ripeness; bruising, lesions and fungal damage are visible-quality targets. Ripeness is not identical to firmness or internal condition. | Apple work uses RGB/color indices and image classifiers for ripeness; RGB-D Fuji datasets label ripe/unripe partly from color and capture date. A recent apple bruising study compared computer vision color against a colorimeter over 21 days. Apples are present in broad fresh/medium/rotten datasets and FruitLife sequences. [Fuji RGB-D paper](https://www.sciencedirect.com/science/article/pii/S0168169925005137), [bruising study](https://www.mdpi.com/2624-7402/7/10/318), [FruitVeg Freshness](https://www.techscience.com/cmc/v71n3/46502/html) | “Ripe/unripe” and “bruised/defective” labels do not yield days left or safety. Cultivar, storage atmosphere, prior handling and internal defects are not controlled by a casual phone photo. |
+| **Banana** | Peel color progression (green → yellow → brown/spotting) is a strong visible ripeness cue; peel appearance does not fully determine flesh texture, taste, or safety. | A smartphone colorimetric study followed 80 Lady Finger bananas daily in a light box, compared phone RGB-derived Lab to a spectrometer, and assigned recognized peel-ripening stages. Another study labels 1,565 RGB images over 20 days as unripe/ripe/overripe under controlled camera/background conditions. [Smartphone colorimetric study](https://www.mdpi.com/1424-8220/23/14/6387), [20-day RGB study](https://www.mdpi.com/2227-9717/13/7/1982) | Adjacent daily images of the same fruit must be grouped in evaluation. A random image split can substantially overstate performance. A peel-stage estimate is not the same as remaining usable days. |
+| **Carrot** | Potential visible cues include wilting/shriveling, surface discoloration, mold and physical damage. Freshness could be operationalized as hydration/crispness, visible decay, or consumer acceptability; these are different outcomes. | Broad RGB fresh/rotten collections include carrots, but reported sources are often internet images. Carrot imaging studies found in this search mostly concern slices, drying, or processed-carrot appearance rather than longitudinal whole-carrot consumer freshness. [Carrot appearance analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8700774/), [carrot slice dehydration multispectral study](https://www.sciencedirect.com/science/article/abs/pii/S0308814615007335) | No strong whole-carrot, phone-photo, specimen-tracked days-left dataset was identified. Do not infer freshness from the processed-carrot findings. |
+| **Cucumber** | Loss of turgor/hydration can appear as wrinkling, uneven texture and reduced gloss; early damage or internal water loss may not be obvious from casual RGB. | A 2026 study paired 4,160 standardized RGB images with gravimetric relative water content (RWC). Four labels were Very Fresh (≥98%), Moderately Fresh (95–98%), Low Freshness (90–95%) and Spoiled (<90%). Its CNN reported 91.35% test accuracy. [Primary study and label protocol](https://www.mdpi.com/2311-7524/12/3/357) | This is a cucumber- and RWC-specific target, with standardized acquisition. Its numerical cutoffs should not be reused for other produce or called an eating-safety boundary. |
+| **Grape** | Berry texture, desiccation, color, berry drop and stem discoloration are reported postharvest quality changes; firmness and decay also matter. | A primary study used 10 bunches per storage condition plus fresh samples, imaged 100 individual berries per class with a flatbed scanner. It distinguished fresh from freezer/refrigerator/room-stored for four weeks with up to 96% accuracy using texture features and Random Forest. [Storage and image-texture study](https://link.springer.com/article/10.1007/s00217-023-04441-4). FruitQ also labels grape images Fresh/Mild/Rotten (video frames). | Its target is storage condition after a fixed four-week treatment, not a continuous freshness score or household shelf life. Scanner images and class-specific storage patterns may be easier than phone photos. Video frames need source-video grouping. |
+| **Onion** | Relevant visible states include sprouting, dry outer-skin damage/discoloration, visible decay and mold. These are distinct conditions: sprouting does not automatically equal rot. | Newly found 2026 reports describe RGB phone-image labels `healthy`, `sprouted`, `spoiled`, and `black mold` on roughly 2.1–2.4k images. A Hugging Face collection separately describes controlled onion shelf-life RGB images at 2, 6, 10 and 14 days after harvest (788 rows). [IoT onion paper](https://www.journals.asianresassoc.org/index.php/irjmt/article/view/7268), [dataset card](https://huggingface.co/datasets/jf-floresriera/agrocomputation_227). A further 2026 paper reports 1,200 images and four ordinal grades, with visual examples of skin condition. [Onion grading paper](https://www.espublisher.com/uploads/article_pdf/faf2504.pdf) | This updates the earlier survey: onion is not a complete absence of public material. The newer sources need archive-level review for provenance, specimen independence, label reliability, licensing and external validation. One paper's headline multimodal results also combine images with environmental/gas sensors, so they cannot be attributed to RGB alone. |
+| **Orange** | Visible mold/lesions can be classified once present, but early citrus fungal decay can be sub-surface and visually indistinguishable from healthy peel. Orange color also varies with cultivar and maturity. | A primary early-decay study inoculated 150 of 280 oranges with *P. digitatum* and used structured-illumination reflectance imaging (visible LED + monochrome camera) to reach 96.4% classification accuracy; ordinary RGB/DC images did not visibly reveal the early decay. [Orange SIRI study](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.952942/full). RGB fresh/medium/rotten sets and phone apps cover obvious states. | The high early-decay result is for purpose-built structured illumination and controlled inoculation, not a single standard smartphone RGB photo. RGB should only claim visible surface-condition detection. |
+| **Potato** | Visible quality targets include greening, sprouting, cuts, mechanical injury, decay, black spots and shape defects. These are not one freshness continuum; greening and sprouting may matter despite no visible rot. | Industrial RGB/depth grading studies use quality/defect labels and controlled conveyor lighting; a recent public Zenodo dataset describes washed/unwashed potatoes plus soil/foreign objects. A warehouse dataset groups multiple defect types together. [Depth grading study](https://onlinelibrary.wiley.com/doi/10.1155/2020/8815896), [Potatoes Dataset (Zenodo)](https://zenodo.org/records/17494608), [warehouse defect study](https://www.mdpi.com/2077-0472/16/16/1738). Broad online fresh/rotten potato labels also exist. | Defect sorting is not days-left prediction. A defect dataset with no normal class or consolidated defect label cannot train a reliable “freshness” score as-is. RGB may miss internal disorders. |
+| **Tomato** | External color is a common maturity cue; defect/decay is separate. Color thresholds are sensitive to illumination, occlusion and cultivar. | Public RGB greenhouse datasets include Plum tomatoes at multiple maturity stages, with field/video and multi-perspective captures. Studies use RGB/HSV/Lab and labels such as immature/mature or multi-stage color/ripeness. A household shelf-life study combined image color with storage temperature/humidity, weight loss and VOC/e-nose data. [Greenhouse tomato benchmark and datasets](https://www.mdpi.com/2073-4395/12/2/356), [tomato multi-sensor shelf-life study](https://www.mdpi.com/2227-9040/13/7/255) | Preharvest maturity labels are not household spoilage labels. Tomato days-left evidence with fused sensors does not transfer to image-only Android predictions. |
+
+## Cross-class data resources
+
+### FruitVeg Freshness
+
+The authors report 60,059 RGB images covering 11 categories, including Apple, Banana, Cucumber, Orange, Potato and Tomato. They manually label `pure-fresh`, `medium-fresh`, and `rotten`; images mix handheld-camera captures and internet-sourced material, with variable backgrounds/lighting and both single and multiple items. Reported overall results were 82% for VGG-16 and 84% / 85% mAP/F1-related metrics for YOLOv5, depending on the metric stated in the paper. This is a relevant baseline source, but the class definitions are visual/manual, and the paper's 70/30 split is described at the image level rather than as item/lot-disjoint. [Paper and dataset description](https://www.techscience.com/cmc/v71n3/46502/html)
+
+### Freshness44
+
+A 2025 paper merges five public sources into 53,616 images, giving 22 produce types, including eight of FridgeFriend's nine classes: Apple, Banana, Carrot, Cucumber, Grape, Orange, Potato, Tomato. It uses binary Fresh/Rotten labels and explicitly excludes intermediate “mild” and mixed-quality images. Its reported test accuracy is very high, but the authors list limitations around mixed states, localization, edge latency, intermediate quality and real-world environmental coverage. The described random train/validation/test partition is not documented as specimen-disjoint. It is a useful benchmark for a narrow binary baseline, not proof of general consumer readiness. [Paper and detailed constituent dataset summaries](https://www.mdpi.com/1424-8220/25/19/5955); [dataset](https://www.kaggle.com/datasets/siavash93/freshness44)
+
+### Freshness labels are inconsistent across sources
+
+Examples include:
+
+- `pure-fresh / medium-fresh / rotten` (FruitVeg Freshness; manual appearance labels)
+- `fresh / stale` (daily smartphone collection and selected video frames in a source used by Freshness44)
+- `fresh / mild / rotten` (FruitQ, with YouTube-derived images)
+- `fresh / rotten` (Freshness44 after excluding mild/mixed items)
+- maturity stages based on peel/fruit color, dates or a trained panel (banana, tomato and other crop studies)
+- numeric physiological measurements such as cucumber RWC, or a specified defect class (sprouting, mold, lesions)
+
+A model trained by merging labels without documenting a conversion rule would learn an incoherent target. The app needs an ontology and written labeling rubric for each class.
+
+## Benchmark validity: how to read published accuracy
+
+1. **Unit of independence:** Images are not specimens. Daily photos, opposite-side views, video frames, augmented copies and near-duplicates must stay in one split group. Use specimen/lot and capture-session grouping. Otherwise the test set can contain near copies of training items.
+2. **External generalization:** Report a held-out store/source, phone/device, variety, season or storage environment where possible. Random splits drawn from a pooled web dataset test interpolation within that pool.
+3. **Ground truth:** A label such as “rotten” from appearance is not equivalent to a microbiological assay, firmness measurement, RWC, sugar/acid result or sensory acceptability. State exactly what the target means.
+4. **Class definition and severity:** Binary fresh/rotten excludes intermediate states; food-specific states may be ordinal or independent defects. Report per-class recall, precision, confusion matrix, calibration and abstention rate, not accuracy alone.
+5. **Dataset provenance and license:** Check original source license/attribution and whether repackaged images preserve it. Verify source, physical item identity, duplicate lineage, labels and split logic from the archive; do not assume a dataset card or paper guarantees these.
+6. **User setting:** Test clutter, multiple foods, occlusion, packaging, variable light, color casts, camera processing, image blur, multiple sides and unseen varieties. Controlled-lightbox success does not imply kitchen performance.
+7. **Safety boundary:** RGB output can describe visible appearance. It cannot certify safety, internal condition, microbial status or absence of pathogens.
+
+## Evidence-based implementation direction
+
+### First target: visible condition, with abstention
+
+For the current app, a defensible first target is **food-specific visible condition** with results like “No obvious surface spoilage visible,” “Visible deterioration detected,” and “I can’t assess this image.” This is more honest than a universal scalar freshness score. It still needs per-class written rubrics, especially for edge cases such as sprouted-but-not-rotten potatoes and onions, ripe-versus-spoiled bananas, and green-but-healthy tomatoes.
+
+Use public datasets as a benchmark/bootstrap, not as deployment truth. Begin data collection with individual food IDs, images over time, both sides/views, phone/device and lighting variation, source/variety, storage notes, and adjudicated labels. For image-only visible condition, capture actual ordinary phone images with realistic scenes; for hidden/early decay, either limit the claim or add a sensing modality.
+
+### Days remaining: a later, separate target
+
+A days-left model needs longitudinal records and an explicit endpoint per food (e.g., a defined quality threshold), not just images tagged “fresh” or “rotten.” It should record storage history/environment and use item/lot-disjoint evaluation. A narrow avocado study demonstrates that such regression can be studied for a specific cultivar and storage experiment; it does not supply a universal mapping for FridgeFriend's nine foods. [Hass avocado study](https://www.mdpi.com/2304-8158/13/8/1150), [dataset, CC BY 4.0](https://data.mendeley.com/datasets/3xd9n945v8/1)
+
+## Sources
+
+The linked primary papers and dataset records above are the sources for the class-specific facts. Further cited works in the initial literature note: [initial freshness literature survey](freshness-literature-survey.md).
+
+## Bottom line
+
+There are workable RGB baselines for visible ripeness or gross defects, but no coherent, externally validated target spanning all nine classes. Recent findings also show that onion datasets exist, though they require a deeper archive/label audit. Fruit-specific labels and cues matter; broad benchmark accuracy does not establish reliability on a friend's phone. The recommended sequence is: finalize per-food labels, audit and group public data, collect specimen-linked app-style data for gaps, run grouped/external evaluation, then decide which outputs are supportable on-device.
