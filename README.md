@@ -4,7 +4,14 @@ An Android app for tracking food and estimating visible produce condition from a
 
 ## Build and run
 
-Install Android Studio, Android SDK Platform 37 and the Android SDK build tools. Set the SDK location in Android Studio or set `ANDROID_HOME` to the SDK directory. The Gradle wrapper uses Gradle 9.6.0 and requests a Java 25 daemon. Gradle can provision the daemon if a compatible JDK is not installed. An internet connection is needed to download Gradle, the JDK if needed, and Android dependencies on the first build.
+Clone the repository and enter the project directory
+
+```bash
+git clone https://github.com/radhikapriyacd24-tech/FridgeFriend.git
+cd FridgeFriend
+```
+
+Install Android Studio, Android SDK Platform 37 and the Android SDK build tools. For command line builds, install a JDK to launch Gradle and make sure `java` is on your PATH. Set the SDK location in Android Studio or set `ANDROID_HOME` to the SDK directory. The Gradle wrapper uses Gradle 9.6.0 and requests a Java 25 daemon. Gradle can provision the daemon if a compatible JDK is not installed. An internet connection is needed to download Gradle, the JDK if needed, and Android dependencies on the first build.
 
 Open the project root in Android Studio and sync Gradle, or run these commands from the root on Linux or macOS.
 
